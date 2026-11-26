@@ -1,0 +1,7 @@
+.venv/
+.seed-emulator/
+shadow-output/
+__pycache__/
+.env
+logs/*
+!logs/.gitkeep
